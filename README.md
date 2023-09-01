@@ -1,7 +1,6 @@
 # Proyecto descontinuado
 
-> :warning: No está siendo mantenido, no recibe actualizaciones. No existe garantía de su funcionamiento ni seguridad. No se recomienda su uso en producción.
-
+> :warning: No está siendo mantenido, no recibe actualizaciones. No existe garantía de su funcionamiento ni seguridad. 
 
 # Quipux comunitario
 
